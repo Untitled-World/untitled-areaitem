@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-areaitem",
+  "kind": "areaitem",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:42:48.394320+00:00",
+  "bundleCount": 57,
+  "fileCount": 114,
+  "totalBytes": 8460847,
+  "files": [
+    {
+      "path": "areaitem0501/areaitem0501.png",
+      "bundleName": "areaitem/areaitem0501",
+      "sha256": "a38cbcfbec04d824515f9cf270359a94d8c4552aea99b566f956a5b17011bd95",
+      "size": 15412,
+      "width": 131,
+      "height": 94
+    },
+    {
+      "path": "areaitem0501/areaitem0501-2.png",
+      "bundleName": "areaitem/areaitem0501",
+      "sha256": "a38cbcfbec04d824515f9cf270359a94d8c4552aea99b566f956a5b17011bd95",
+      "size": 15412,
+      "width": 131,
+      "height": 94
+    },
+    {
+      "path": "areaitem0502/areaitem0502.png",
+      "bundleName": "areaitem/areaitem0502",
+      "sha256": "dae85b0ba45d07374bd8e20c8a1dc0447bdb1c0ee13847cfa9370d4cf2026af7",
+      "size": 20754,
+      "width": 144,
+      "height": 80
+    },
+    {
+      "path": "areaitem0502/areaitem0502-2.png",
+      "bundleName": "areaitem/areaitem0502",
+      "sha256": "dae85b0ba45d07374bd8e20c8a1dc0447bdb1c0ee13847cfa9370d4cf2026af7",
+      "size": 20754,
+      "width": 144,
+      "height": 80
+    },
+    {
+      "path": "areaitem0503/areaitem0503.png",
+      "bundleName": "areaitem/areaitem0503",
+      "sha256": "18813909d88362122e7ceb35c910862eb80302d5e2858211ab6133419c66b3e9",
+      "size": 16262,
+      "width": 103,
+      "height": 104
+    },
+    {
+      "path": "areaitem0503/areaitem0503-2.png",
+      "bundleName": "areaitem/areaitem0503",
+      "sha256": "18813909d88362122e7ceb35c910862eb80302d5e2858211ab6133419c66b3e9",
+      "size": 16262,
+      "width": 103,
+      "height": 104
+    },
+    {
+      "path": "areaitem0504/areaitem0504.png",
+      "bundleName": "areaitem/areaitem0504",
+      "sha256": "d19e89c1746f2705ebbf70174429861abfdee2087499a3697dfbf1214540c226",
+      "size": 41042,
+      "width": 198,
+      "height": 312
+    },
+    {
+      "path": "areaitem0504/areaitem0504-2.png",
+      "bundleName": "areaitem/areaitem0504",
+      "sha256": "d19e89c1746f2705ebbf70174429861abfdee2087499a3697dfbf1214540c226",
+      "size": 41042,
+      "width": 198,
+      "height": 312
+    },
+    {
+      "path": "areaitem0505/areaitem0505.png",
+      "bundleName": "areaitem/areaitem0505",
+      "sha256": "761f465423e1abfaaa99719208611e9282b1cd24f10dd57b4b9056c75abbc731",
+      "size": 34883,
+      "width": 190,
+      "height": 273
+    },
+    {
+      "path": "areaitem0505/areaitem0505-2.png",
+      "bundleName": "areaitem/areaitem0505",
+      "sha256": "761f465423e1abfaaa99719208611e9282b1cd24f10dd57b4b9056c75abbc731",
+      "size": 34883,
+      "width": 190,
+      "height": 273
+    },
+    {
+      "path": "areaitem0506/areaitem0506.png",
+      "bundleName": "areaitem/areaitem0506",
+      "sha256": "f5dd7d2707da3d44a9628ffcc9583a576cc9068d0af0bbba26555f4bb5e9f880",
+      "size": 36826,
+      "width": 191,
+      "height": 301
+    },
+    {
+      "path": "areaitem0506/areaitem0506-2.png",
+      "bundleName": "areaitem/areaitem0506",
+      "sha256": "f5dd7d2707da3d44a9628ffcc9583a576cc9068d0af0bbba26555f4bb5e9f880",
+      "size": 36826,
+      "width": 191,
+      "height": 301
+    },
+    {
+      "path": "areaitem0507/areaitem0507.png",
+      "bundleName": "areaitem/areaitem0507",
+      "sha256": "fc6631cbeb162e2a6068b6f865e649fccc00d2ace922884d9a6617ee9a527445",
+      "size": 17082,
+      "width": 119,
+      "height": 143
+    },
+    {
+      "path": "areaitem0507/areaitem0507-2.png",
+      "bundleName": "areaitem/areaitem0507",
+      "sha256": "fc6631cbeb162e2a6068b6f865e649fccc00d2ace922884d9a6617ee9a527445",
+      "size": 17082,
+      "width": 119,
+      "height": 143
+    },
+    {
+      "path": "areaitem0508/areaitem0508.png",
+      "bundleName": "areaitem/areaitem0508",
+      "sha256": "d906b8963da03324c00d2f1af01ff7b80fdb68c72138a2f96aa856193d3e34be",
+      "size": 6673,
+      "width": 98,
+      "height": 50
+    },
+    {
+      "path": "areaitem0508/areaitem0508-2.png",
+      "bundleName": "areaitem/areaitem0508",
+      "sha256": "d906b8963da03324c00d2f1af01ff7b80fdb68c72138a2f96aa856193d3e34be",
+      "size": 6673,
+      "width": 98,
+      "height": 50
+    },
+    {
+      "path": "areaitem0509/areaitem0509.png",
+      "bundleName": "areaitem/areaitem0509",
+      "sha256": "b6db00f645fdc8677dee1800880074ecb5942ab056591e4184a4a0cb7f055110",
+      "size": 36213,
+      "width": 267,
+      "height": 199
+    },
+    {
+      "path": "areaitem0509/areaitem0509-2.png",
+      "bundleName": "areaitem/areaitem0509",
+      "sha256": "b6db00f645fdc8677dee1800880074ecb5942ab056591e4184a4a0cb7f055110",
+      "size": 36213,
+      "width": 267,
+      "height": 199
+    },
+    {
+      "path": "areaitem0701/areaitem0701.png",
+      "bundleName": "areaitem/areaitem0701",
+      "sha256": "e9510977ee3922436047c9067d7532b68b5bcf6f999eefbbfe7ddab9fa31612e",
+      "size": 36435,
+      "width": 267,
+      "height": 134
+    },
+    {
+      "path": "areaitem0701/areaitem0701-2.png",
+      "bundleName": "areaitem/areaitem0701",
+      "sha256": "e9510977ee3922436047c9067d7532b68b5bcf6f999eefbbfe7ddab9fa31612e",
+      "size": 36435,
+      "width": 267,
+      "height": 134
+    },
+    {
+      "path": "areaitem0702/areaitem0702.png",
+      "bundleName": "areaitem/areaitem0702",
+      "sha256": "fb6bc7e35705ab53b659453e61faef2f8ad2835ebbf8c9117e9c798abc7e8680",
+      "size": 23908,
+      "width": 202,
+      "height": 132
+    },
+    {
+      "path": "areaitem0702/areaitem0702-2.png",
+      "bundleName": "areaitem/areaitem0702",
+      "sha256": "fb6bc7e35705ab53b659453e61faef2f8ad2835ebbf8c9117e9c798abc7e8680",
+      "size": 23908,
+      "width": 202,
+      "height": 132
+    },
+    {
+      "path": "areaitem0703/areaitem0703.png",
+      "bundleName": "areaitem/areaitem0703",
+      "sha256": "a81deeeca563084a87c2bbe02fd8027e1eea9064d0988aeff7838c9662a835c4",
+      "size": 27191,
+      "width": 253,
+      "height": 122
+    },
+    {
+      "path": "areaitem0703/areaitem0703-2.png",
+      "bundleName": "areaitem/areaitem0703",
+      "sha256": "a81deeeca563084a87c2bbe02fd8027e1eea9064d0988aeff7838c9662a835c4",
+      "size": 27191,
+      "width": 253,
+      "height": 122
+    },
+    {
+      "path": "areaitem0704/areaitem0704.png",
+      "bundleName": "areaitem/areaitem0704",
+      "sha256": "272ff894de1ec5accfd36d5aa54b75a548c4ccb6500ad05912a58cbc4dfba753",
+      "size": 12741,
+      "width": 150,
+      "height": 77
+    },
+    {
+      "path": "areaitem0704/areaitem0704-2.png",
+      "bundleName": "areaitem/areaitem0704",
+      "sha256": "272ff894de1ec5accfd36d5aa54b75a548c4ccb6500ad05912a58cbc4dfba753",
+      "size": 12741,
+      "width": 150,
+      "height": 77
+    },
+    {
+      "path": "areaitem0705/areaitem0705.png",
+      "bundleName": "areaitem/areaitem0705",
+      "sha256": "06e998c01758773d4fe9734504425bc19f413f6fc7e4d9266b62fe1b4d81ef54",
+      "size": 57284,
+      "width": 161,
+      "height": 281
+    },
+    {
+      "path": "areaitem0705/areaitem0705-2.png",
+      "bundleName": "areaitem/areaitem0705",
+      "sha256": "06e998c01758773d4fe9734504425bc19f413f6fc7e4d9266b62fe1b4d81ef54",
+      "size": 57284,
+      "width": 161,
+      "height": 281
+    },
+    {
+      "path": "areaitem0706/areaitem0706.png",
+      "bundleName": "areaitem/areaitem0706",
+      "sha256": "f41d07d5f8b870333793a753911f271efd0b8862cb63ea0a3458356d2268f024",
+      "size": 67862,
+      "width": 173,
+      "height": 292
+    },
+    {
+      "path": "areaitem0706/areaitem0706-2.png",
+      "bundleName": "areaitem/areaitem0706",
+      "sha256": "f41d07d5f8b870333793a753911f271efd0b8862cb63ea0a3458356d2268f024",
+      "size": 67862,
+      "width": 173,
+      "height": 292
+    },
+    {
+      "path": "areaitem0707/areaitem0707.png",
+      "bundleName": "areaitem/areaitem0707",
+      "sha256": "fbe617ed3163afd48793f17162492429cad9400a096d88309ce99f8c091ac9ee",
+      "size": 1352299,
+      "width": 1601,
+      "height": 913
+    },
+    {
+      "path": "areaitem0707/areaitem0707-2.png",
+      "bundleName": "areaitem/areaitem0707",
+      "sha256": "fbe617ed3163afd48793f17162492429cad9400a096d88309ce99f8c091ac9ee",
+      "size": 1352299,
+      "width": 1601,
+      "height": 913
+    },
+    {
+      "path": "areaitem0708/areaitem0708.png",
+      "bundleName": "areaitem/areaitem0708",
+      "sha256": "48f7cf016d12c5f27b134bdb9d3df18482ce7cfe6eae61bc695acdca7ccbc5ba",
+      "size": 21768,
+      "width": 191,
+      "height": 97
+    },
+    {
+      "path": "areaitem0708/areaitem0708-2.png",
+      "bundleName": "areaitem/areaitem0708",
+      "sha256": "48f7cf016d12c5f27b134bdb9d3df18482ce7cfe6eae61bc695acdca7ccbc5ba",
+      "size": 21768,
+      "width": 191,
+      "height": 97
+    },
+    {
+      "path": "areaitem0709/areaitem0709.png",
+      "bundleName": "areaitem/areaitem0709",
+      "sha256": "7a4b6f889be7fc6c392473e87910fe69e30be66d47668fee14e580290ccb2e83",
+      "size": 71405,
+      "width": 296,
+      "height": 316
+    },
+    {
+      "path": "areaitem0709/areaitem0709-2.png",
+      "bundleName": "areaitem/areaitem0709",
+      "sha256": "7a4b6f889be7fc6c392473e87910fe69e30be66d47668fee14e580290ccb2e83",
+      "size": 71405,
+      "width": 296,
+      "height": 316
+    },
+    {
+      "path": "areaitem0801/areaitem0801.png",
+      "bundleName": "areaitem/areaitem0801",
+      "sha256": "bc2403eb6f88dcc03370bac2d3a475f4783dca8d218aa5e53c04ed4870f4d17f",
+      "size": 57372,
+      "width": 332,
+      "height": 226
+    },
+    {
+      "path": "areaitem0801/areaitem0801-2.png",
+      "bundleName": "areaitem/areaitem0801",
+      "sha256": "bc2403eb6f88dcc03370bac2d3a475f4783dca8d218aa5e53c04ed4870f4d17f",
+      "size": 57372,
+      "width": 332,
+      "height": 226
+    },
+    {
+      "path": "areaitem0802/areaitem0802.png",
+      "bundleName": "areaitem/areaitem0802",
+      "sha256": "90573b9d35fa65bb51b64bceb03364b4c52fbf5dbeb3236c41c352f0825b8ac3",
+      "size": 28190,
+      "width": 243,
+      "height": 114
+    },
+    {
+      "path": "areaitem0802/areaitem0802-2.png",
+      "bundleName": "areaitem/areaitem0802",
+      "sha256": "90573b9d35fa65bb51b64bceb03364b4c52fbf5dbeb3236c41c352f0825b8ac3",
+      "size": 28190,
+      "width": 243,
+      "height": 114
+    },
+    {
+      "path": "areaitem0803/areaitem0803.png",
+      "bundleName": "areaitem/areaitem0803",
+      "sha256": "3cf6406f7216d9604bb93448f1bfe8a40fda604cb1f7c2b02bfdd25bed358e62",
+      "size": 16201,
+      "width": 155,
+      "height": 97
+    },
+    {
+      "path": "areaitem0803/areaitem0803-2.png",
+      "bundleName": "areaitem/areaitem0803",
+      "sha256": "3cf6406f7216d9604bb93448f1bfe8a40fda604cb1f7c2b02bfdd25bed358e62",
+      "size": 16201,
+      "width": 155,
+      "height": 97
+    },
+    {
+      "path": "areaitem0804/areaitem0804.png",
+      "bundleName": "areaitem/areaitem0804",
+      "sha256": "c69b76c3e8168acbc04437ae3e97f2679223d7953d2f06738ab152366cfa2390",
+      "size": 7533,
+      "width": 120,
+      "height": 44
+    },
+    {
+      "path": "areaitem0804/areaitem0804-2.png",
+      "bundleName": "areaitem/areaitem0804",
+      "sha256": "c69b76c3e8168acbc04437ae3e97f2679223d7953d2f06738ab152366cfa2390",
+      "size": 7533,
+      "width": 120,
+      "height": 44
+    },
+    {
+      "path": "areaitem0805/areaitem0805.png",
+      "bundleName": "areaitem/areaitem0805",
+      "sha256": "b8c60a4b08bc739934dafb360c08cb8aad5871e1f0a466d18ccaa553ee3b1f17",
+      "size": 4708,
+      "width": 39,
+      "height": 77
+    },
+    {
+      "path": "areaitem0805/areaitem0805-2.png",
+      "bundleName": "areaitem/areaitem0805",
+      "sha256": "b8c60a4b08bc739934dafb360c08cb8aad5871e1f0a466d18ccaa553ee3b1f17",
+      "size": 4708,
+      "width": 39,
+      "height": 77
+    },
+    {
+      "path": "areaitem0806/areaitem0806.png",
+      "bundleName": "areaitem/areaitem0806",
+      "sha256": "a8483ea1c109736b2a4e8f5e626fd44756e4694a05e71a90e96d615f59cd8196",
+      "size": 9822,
+      "width": 93,
+      "height": 80
+    },
+    {
+      "path": "areaitem0806/areaitem0806-2.png",
+      "bundleName": "areaitem/areaitem0806",
+      "sha256": "a8483ea1c109736b2a4e8f5e626fd44756e4694a05e71a90e96d615f59cd8196",
+      "size": 9822,
+      "width": 93,
+      "height": 80
+    },
+    {
+      "path": "areaitem0807/areaitem0807.png",
+      "bundleName": "areaitem/areaitem0807",
+      "sha256": "5cb0c3fd71eb3ca0975d398d518d2844aa3f03e297ff6f2db060151afe7a2688",
+      "size": 5187,
+      "width": 59,
+      "height": 75
+    },
+    {
+      "path": "areaitem0807/areaitem0807-2.png",
+      "bundleName": "areaitem/areaitem0807",
+      "sha256": "5cb0c3fd71eb3ca0975d398d518d2844aa3f03e297ff6f2db060151afe7a2688",
+      "size": 5187,
+      "width": 59,
+      "height": 75
+    },
+    {
+      "path": "areaitem0808/areaitem0808.png",
+      "bundleName": "areaitem/areaitem0808",
+      "sha256": "dde2e969998db7b12480cb52027fae5cd6e39765c1b061387018457adbd9aabd",
+      "size": 60890,
+      "width": 205,
+      "height": 233
+    },
+    {
+      "path": "areaitem0808/areaitem0808-2.png",
+      "bundleName": "areaitem/areaitem0808",
+      "sha256": "dde2e969998db7b12480cb52027fae5cd6e39765c1b061387018457adbd9aabd",
+      "size": 60890,
+      "width": 205,
+      "height": 233
+    },
+    {
+      "path": "areaitem0809/areaitem0809.png",
+      "bundleName": "areaitem/areaitem0809",
+      "sha256": "476e7489170ffc5eafff74c3f11c8e283a68f59b46791adb2c65481d658044c4",
+      "size": 163216,
+      "width": 399,
+      "height": 270
+    },
+    {
+      "path": "areaitem0809/areaitem0809-2.png",
+      "bundleName": "areaitem/areaitem0809",
+      "sha256": "476e7489170ffc5eafff74c3f11c8e283a68f59b46791adb2c65481d658044c4",
+      "size": 163216,
+      "width": 399,
+      "height": 270
+    },
+    {
+      "path": "areaitem0810/areaitem0810.png",
+      "bundleName": "areaitem/areaitem0810",
+      "sha256": "44e5062f2dd54b54b366449cb014c51ec11f06adc02394cae94ee91300ec847c",
+      "size": 12221,
+      "width": 161,
+      "height": 127
+    },
+    {
+      "path": "areaitem0810/areaitem0810-2.png",
+      "bundleName": "areaitem/areaitem0810",
+      "sha256": "44e5062f2dd54b54b366449cb014c51ec11f06adc02394cae94ee91300ec847c",
+      "size": 12221,
+      "width": 161,
+      "height": 127
+    },
+    {
+      "path": "areaitem0901/areaitem0901.png",
+      "bundleName": "areaitem/areaitem0901",
+      "sha256": "102cd69eebdee62995b3fe29b80a2de51c2bed4db6e0283bbf997488dabf05c4",
+      "size": 53020,
+      "width": 220,
+      "height": 295
+    },
+    {
+      "path": "areaitem0901/areaitem0901-2.png",
+      "bundleName": "areaitem/areaitem0901",
+      "sha256": "102cd69eebdee62995b3fe29b80a2de51c2bed4db6e0283bbf997488dabf05c4",
+      "size": 53020,
+      "width": 220,
+      "height": 295
+    },
+    {
+      "path": "areaitem0902/areaitem0902.png",
+      "bundleName": "areaitem/areaitem0902",
+      "sha256": "72b5d65c933514fe8afb8d86cbc843c94cbf5049e8f92cd9b9a75ca933dfbb6a",
+      "size": 56424,
+      "width": 180,
+      "height": 191
+    },
+    {
+      "path": "areaitem0902/areaitem0902-2.png",
+      "bundleName": "areaitem/areaitem0902",
+      "sha256": "72b5d65c933514fe8afb8d86cbc843c94cbf5049e8f92cd9b9a75ca933dfbb6a",
+      "size": 56424,
+      "width": 180,
+      "height": 191
+    },
+    {
+      "path": "areaitem0903/areaitem0903.png",
+      "bundleName": "areaitem/areaitem0903",
+      "sha256": "03aea4a781d1e3413e40f1c355c9238a2dc4ecd942366c83f7515a6a19196231",
+      "size": 46672,
+      "width": 192,
+      "height": 194
+    },
+    {
+      "path": "areaitem0903/areaitem0903-2.png",
+      "bundleName": "areaitem/areaitem0903",
+      "sha256": "03aea4a781d1e3413e40f1c355c9238a2dc4ecd942366c83f7515a6a19196231",
+      "size": 46672,
+      "width": 192,
+      "height": 194
+    },
+    {
+      "path": "areaitem0904/areaitem0904.png",
+      "bundleName": "areaitem/areaitem0904",
+      "sha256": "f1e13699a37813dfe424bdc8e07643d78baa3c796c08079ec93e1eb42f86371f",
+      "size": 41598,
+      "width": 261,
+      "height": 148
+    },
+    {
+      "path": "areaitem0904/areaitem0904-2.png",
+      "bundleName": "areaitem/areaitem0904",
+      "sha256": "f1e13699a37813dfe424bdc8e07643d78baa3c796c08079ec93e1eb42f86371f",
+      "size": 41598,
+      "width": 261,
+      "height": 148
+    },
+    {
+      "path": "areaitem0905/areaitem0905.png",
+      "bundleName": "areaitem/areaitem0905",
+      "sha256": "93c556cd3fd511269eb779ad8545441d9cdf402d1d992c3c5e24b3d0551c2ce5",
+      "size": 54251,
+      "width": 249,
+      "height": 238
+    },
+    {
+      "path": "areaitem0905/areaitem0905-2.png",
+      "bundleName": "areaitem/areaitem0905",
+      "sha256": "93c556cd3fd511269eb779ad8545441d9cdf402d1d992c3c5e24b3d0551c2ce5",
+      "size": 54251,
+      "width": 249,
+      "height": 238
+    },
+    {
+      "path": "areaitem0906/areaitem0906.png",
+      "bundleName": "areaitem/areaitem0906",
+      "sha256": "bc8dd85ae0b81d0d1f97cd239d778afbce67fba8064215efb827d3b1f6875306",
+      "size": 6706,
+      "width": 72,
+      "height": 163
+    },
+    {
+      "path": "areaitem0906/areaitem0906-2.png",
+      "bundleName": "areaitem/areaitem0906",
+      "sha256": "bc8dd85ae0b81d0d1f97cd239d778afbce67fba8064215efb827d3b1f6875306",
+      "size": 6706,
+      "width": 72,
+      "height": 163
+    },
+    {
+      "path": "areaitem0907/areaitem0907.png",
+      "bundleName": "areaitem/areaitem0907",
+      "sha256": "7b9e7d2efc785dc09e844fd0cd39f641a713edd4295b7541e288606bd07145ba",
+      "size": 332430,
+      "width": 701,
+      "height": 514
+    },
+    {
+      "path": "areaitem0907/areaitem0907-2.png",
+      "bundleName": "areaitem/areaitem0907",
+      "sha256": "7b9e7d2efc785dc09e844fd0cd39f641a713edd4295b7541e288606bd07145ba",
+      "size": 332430,
+      "width": 701,
+      "height": 514
+    },
+    {
+      "path": "areaitem0908/areaitem0908.png",
+      "bundleName": "areaitem/areaitem0908",
+      "sha256": "471099cdba7a7c5741c3f8560cde984be2b168a030ba3965b10b497ef609c557",
+      "size": 106320,
+      "width": 593,
+      "height": 436
+    },
+    {
+      "path": "areaitem0908/areaitem0908-2.png",
+      "bundleName": "areaitem/areaitem0908",
+      "sha256": "471099cdba7a7c5741c3f8560cde984be2b168a030ba3965b10b497ef609c557",
+      "size": 106320,
+      "width": 593,
+      "height": 436
+    },
+    {
+      "path": "areaitem0909/areaitem0909.png",
+      "bundleName": "areaitem/areaitem0909",
+      "sha256": "c1cf722967ce9cfae3ede4ef714ff3d9956fcce2db5cf920d54ba0cfb3620b80",
+      "size": 34512,
+      "width": 217,
+      "height": 301
+    },
+    {
+      "path": "areaitem0909/areaitem0909-2.png",
+      "bundleName": "areaitem/areaitem0909",
+      "sha256": "c1cf722967ce9cfae3ede4ef714ff3d9956fcce2db5cf920d54ba0cfb3620b80",
+      "size": 34512,
+      "width": 217,
+      "height": 301
+    },
+    {
+      "path": "areaitem1/areaItem_01_sample.png",
+      "bundleName": "areaitem/areaitem1",
+      "sha256": "178783852e39ca0acc263c1ac33946fc83a4df45df9bd9c7ad91b719f98f39ee",
+      "size": 21876,
+      "width": 210,
+      "height": 210
+    },
+    {
+      "path": "areaitem1/areaItem_01_sample-2.png",
+      "bundleName": "areaitem/areaitem1",
+      "sha256": "9cbf8dfc37f95c24eda71747665f5560e6a82cd1947e3dde05f5bc81d521becc",
+      "size": 20335,
+      "width": 180,
+      "height": 206
+    },
+    {
+      "path": "areaitem100/areaitem100.png",
+      "bundleName": "areaitem/areaitem100",
+      "sha256": "f3cc04fa455177b0a4dfdfff4ea30bcae7b3166b92c4fa39829340fa79428d8a",
+      "size": 19375,
+      "width": 105,
+      "height": 140
+    },
+    {
+      "path": "areaitem100/areaitem100-2.png",
+      "bundleName": "areaitem/areaitem100",
+      "sha256": "f3cc04fa455177b0a4dfdfff4ea30bcae7b3166b92c4fa39829340fa79428d8a",
+      "size": 19375,
+      "width": 105,
+      "height": 140
+    },
+    {
+      "path": "areaitem1001/areaitem1001.png",
+      "bundleName": "areaitem/areaitem1001",
+      "sha256": "b2140fb311bb9c514e017f06b4f9364c9666cc13203ac6ba2a8d3d0baf9a8896",
+      "size": 8807,
+      "width": 140,
+      "height": 71
+    },
+    {
+      "path": "areaitem1001/areaitem1001-2.png",
+      "bundleName": "areaitem/areaitem1001",
+      "sha256": "b2140fb311bb9c514e017f06b4f9364c9666cc13203ac6ba2a8d3d0baf9a8896",
+      "size": 8807,
+      "width": 140,
+      "height": 71
+    },
+    {
+      "path": "areaitem1002/areaitem1002.png",
+      "bundleName": "areaitem/areaitem1002",
+      "sha256": "19b7b0fd0ad8147cddf16d64d19c4eb8b172fd1bd386329e68ab204dd8544ed4",
+      "size": 19545,
+      "width": 183,
+      "height": 132
+    },
+    {
+      "path": "areaitem1002/areaitem1002-2.png",
+      "bundleName": "areaitem/areaitem1002",
+      "sha256": "19b7b0fd0ad8147cddf16d64d19c4eb8b172fd1bd386329e68ab204dd8544ed4",
+      "size": 19545,
+      "width": 183,
+      "height": 132
+    },
+    {
+      "path": "areaitem1003/areaitem1003.png",
+      "bundleName": "areaitem/areaitem1003",
+      "sha256": "18214a26df05bea367cc6009f635f52bd8da4b862aa6fda17b537e4da54d4287",
+      "size": 31744,
+      "width": 159,
+      "height": 222
+    },
+    {
+      "path": "areaitem1003/areaitem1003-2.png",
+      "bundleName": "areaitem/areaitem1003",
+      "sha256": "18214a26df05bea367cc6009f635f52bd8da4b862aa6fda17b537e4da54d4287",
+      "size": 31744,
+      "width": 159,
+      "height": 222
+    },
+    {
+      "path": "areaitem1004/areaitem1004.png",
+      "bundleName": "areaitem/areaitem1004",
+      "sha256": "f50625641ae6ce6d11b86e9014c812206694798f63c678e4b6a2fcf3f64a57ff",
+      "size": 30421,
+      "width": 152,
+      "height": 208
+    },
+    {
+      "path": "areaitem1004/areaitem1004-2.png",
+      "bundleName": "areaitem/areaitem1004",
+      "sha256": "f50625641ae6ce6d11b86e9014c812206694798f63c678e4b6a2fcf3f64a57ff",
+      "size": 30421,
+      "width": 152,
+      "height": 208
+    },
+    {
+      "path": "areaitem1005/areaitem1005.png",
+      "bundleName": "areaitem/areaitem1005",
+      "sha256": "8a6c9c23701cead53897eb30a7649b0127a7d2344cf354036879b28c75398e71",
+      "size": 8502,
+      "width": 110,
+      "height": 63
+    },
+    {
+      "path": "areaitem1005/areaitem1005-2.png",
+      "bundleName": "areaitem/areaitem1005",
+      "sha256": "8a6c9c23701cead53897eb30a7649b0127a7d2344cf354036879b28c75398e71",
+      "size": 8502,
+      "width": 110,
+      "height": 63
+    },
+    {
+      "path": "areaitem1006/areaitem1006.png",
+      "bundleName": "areaitem/areaitem1006",
+      "sha256": "4c8326c91995093eccc3ba72181f4543faf4fa9c5bf56983c3574a38dda46723",
+      "size": 20414,
+      "width": 226,
+      "height": 141
+    },
+    {
+      "path": "areaitem1006/areaitem1006-2.png",
+      "bundleName": "areaitem/areaitem1006",
+      "sha256": "4c8326c91995093eccc3ba72181f4543faf4fa9c5bf56983c3574a38dda46723",
+      "size": 20414,
+      "width": 226,
+      "height": 141
+    },
+    {
+      "path": "areaitem1007/areaitem1007.png",
+      "bundleName": "areaitem/areaitem1007",
+      "sha256": "a4e3c88c3ac00ad9c5659d9c5e5d16266573de86a0f04948bfccfb264765e4c4",
+      "size": 17946,
+      "width": 184,
+      "height": 174
+    },
+    {
+      "path": "areaitem1007/areaitem1007-2.png",
+      "bundleName": "areaitem/areaitem1007",
+      "sha256": "a4e3c88c3ac00ad9c5659d9c5e5d16266573de86a0f04948bfccfb264765e4c4",
+      "size": 17946,
+      "width": 184,
+      "height": 174
+    },
+    {
+      "path": "areaitem1008/areaitem1008.png",
+      "bundleName": "areaitem/areaitem1008",
+      "sha256": "9c696c968b7ccdbe8d639324c8ce9f77eac43d13d54f033ac23955fd0c50bf9e",
+      "size": 11779,
+      "width": 201,
+      "height": 114
+    },
+    {
+      "path": "areaitem1008/areaitem1008-2.png",
+      "bundleName": "areaitem/areaitem1008",
+      "sha256": "9c696c968b7ccdbe8d639324c8ce9f77eac43d13d54f033ac23955fd0c50bf9e",
+      "size": 11779,
+      "width": 201,
+      "height": 114
+    },
+    {
+      "path": "areaitem1101/areaitem1101.png",
+      "bundleName": "areaitem/areaitem1101",
+      "sha256": "f6411af8daaf7cb8e8f97c02bcc117ce31178139e53de3d89a1a73c17b31a340",
+      "size": 103381,
+      "width": 408,
+      "height": 276
+    },
+    {
+      "path": "areaitem1101/areaitem1101-2.png",
+      "bundleName": "areaitem/areaitem1101",
+      "sha256": "f6411af8daaf7cb8e8f97c02bcc117ce31178139e53de3d89a1a73c17b31a340",
+      "size": 103381,
+      "width": 408,
+      "height": 276
+    },
+    {
+      "path": "areaitem1102/areaitem1102.png",
+      "bundleName": "areaitem/areaitem1102",
+      "sha256": "789e87388cfc95782d3325b06a9d57d7f12e64ad124a2e3fa72bffc095aaee71",
+      "size": 130162,
+      "width": 342,
+      "height": 418
+    },
+    {
+      "path": "areaitem1102/areaitem1102-2.png",
+      "bundleName": "areaitem/areaitem1102",
+      "sha256": "789e87388cfc95782d3325b06a9d57d7f12e64ad124a2e3fa72bffc095aaee71",
+      "size": 130162,
+      "width": 342,
+      "height": 418
+    },
+    {
+      "path": "areaitem1103/areaitem1103.png",
+      "bundleName": "areaitem/areaitem1103",
+      "sha256": "f43ba52d5bc851562cab24a491a141b7bf16bb306883a23868f1970b41410525",
+      "size": 104676,
+      "width": 403,
+      "height": 514
+    },
+    {
+      "path": "areaitem1103/areaitem1103-2.png",
+      "bundleName": "areaitem/areaitem1103",
+      "sha256": "f43ba52d5bc851562cab24a491a141b7bf16bb306883a23868f1970b41410525",
+      "size": 104676,
+      "width": 403,
+      "height": 514
+    },
+    {
+      "path": "areaitem1104/areaitem1104.png",
+      "bundleName": "areaitem/areaitem1104",
+      "sha256": "d1d1733973554c52adfade8454922b473e67e59da9854d9164a04f6d4930968e",
+      "size": 118812,
+      "width": 432,
+      "height": 506
+    },
+    {
+      "path": "areaitem1104/areaitem1104-2.png",
+      "bundleName": "areaitem/areaitem1104",
+      "sha256": "d1d1733973554c52adfade8454922b473e67e59da9854d9164a04f6d4930968e",
+      "size": 118812,
+      "width": 432,
+      "height": 506
+    },
+    {
+      "path": "areaitem1105/areaitem1105.png",
+      "bundleName": "areaitem/areaitem1105",
+      "sha256": "ef44b63f19845a09f7c3a6db32241dccf109d138932cacd2667b1d766bbab9ac",
+      "size": 93792,
+      "width": 322,
+      "height": 292
+    },
+    {
+      "path": "areaitem1105/areaitem1105-2.png",
+      "bundleName": "areaitem/areaitem1105",
+      "sha256": "ef44b63f19845a09f7c3a6db32241dccf109d138932cacd2667b1d766bbab9ac",
+      "size": 93792,
+      "width": 322,
+      "height": 292
+    },
+    {
+      "path": "areaitem1301/areaitem1301.png",
+      "bundleName": "areaitem/areaitem1301",
+      "sha256": "54ee0f499fb8e1ae79e8a72c185332d8c4921d9bf7d9aaad540f61d600757ff2",
+      "size": 89001,
+      "width": 340,
+      "height": 160
+    },
+    {
+      "path": "areaitem1301/areaitem1301-2.png",
+      "bundleName": "areaitem/areaitem1301",
+      "sha256": "54ee0f499fb8e1ae79e8a72c185332d8c4921d9bf7d9aaad540f61d600757ff2",
+      "size": 89001,
+      "width": 340,
+      "height": 160
+    },
+    {
+      "path": "areaitem1302/areaitem1302.png",
+      "bundleName": "areaitem/areaitem1302",
+      "sha256": "b1ea7c0761ab8b0ef974ee5f5d3ce91ff8d5c0ccecbfea3f1376d48431953a9f",
+      "size": 149642,
+      "width": 477,
+      "height": 227
+    },
+    {
+      "path": "areaitem1302/areaitem1302-2.png",
+      "bundleName": "areaitem/areaitem1302",
+      "sha256": "b1ea7c0761ab8b0ef974ee5f5d3ce91ff8d5c0ccecbfea3f1376d48431953a9f",
+      "size": 149642,
+      "width": 477,
+      "height": 227
+    },
+    {
+      "path": "areaitem1303/areaitem1303.png",
+      "bundleName": "areaitem/areaitem1303",
+      "sha256": "0703bf442fb071e708a7fa60012e53bd650c65cc42289bf0d5f2572899efe1d5",
+      "size": 71369,
+      "width": 368,
+      "height": 140
+    },
+    {
+      "path": "areaitem1303/areaitem1303-2.png",
+      "bundleName": "areaitem/areaitem1303",
+      "sha256": "0703bf442fb071e708a7fa60012e53bd650c65cc42289bf0d5f2572899efe1d5",
+      "size": 71369,
+      "width": 368,
+      "height": 140
+    },
+    {
+      "path": "areaitem1304/areaitem1304.png",
+      "bundleName": "areaitem/areaitem1304",
+      "sha256": "91ead66ba75a66fb0dd1aa65d10d2efeb121ecb8bb7d43892bd0cc70524c79dc",
+      "size": 33330,
+      "width": 327,
+      "height": 73
+    },
+    {
+      "path": "areaitem1304/areaitem1304-2.png",
+      "bundleName": "areaitem/areaitem1304",
+      "sha256": "91ead66ba75a66fb0dd1aa65d10d2efeb121ecb8bb7d43892bd0cc70524c79dc",
+      "size": 33330,
+      "width": 327,
+      "height": 73
+    },
+    {
+      "path": "areaitem1305/areaitem1305.png",
+      "bundleName": "areaitem/areaitem1305",
+      "sha256": "06f72f39f1a389d00eacb9f8822eaab66b821f971e73ab490bb22e0b6ee6233f",
+      "size": 153307,
+      "width": 517,
+      "height": 236
+    },
+    {
+      "path": "areaitem1305/areaitem1305-2.png",
+      "bundleName": "areaitem/areaitem1305",
+      "sha256": "06f72f39f1a389d00eacb9f8822eaab66b821f971e73ab490bb22e0b6ee6233f",
+      "size": 153307,
+      "width": 517,
+      "height": 236
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/areaitem/areaitem0501",
+      "bundleName": "areaitem/areaitem0501",
+      "sha256": "d5057533db7eb74a5a564fde20fa83168d69a864f90bf9f32f5084ae32cf4527",
+      "size": 13584
+    },
+    {
+      "path": "bundles/areaitem/areaitem0502",
+      "bundleName": "areaitem/areaitem0502",
+      "sha256": "187f95d19a55a6db0dadda33812d629957e692e28d2cf1b75e05456f34c85bab",
+      "size": 13846
+    },
+    {
+      "path": "bundles/areaitem/areaitem0503",
+      "bundleName": "areaitem/areaitem0503",
+      "sha256": "6cfb9f3dd83ae6bed6201b2144b0f315c4d641067d1886a694a2a3ca975cdadc",
+      "size": 13639
+    },
+    {
+      "path": "bundles/areaitem/areaitem0504",
+      "bundleName": "areaitem/areaitem0504",
+      "sha256": "09ace5355d95ebd0b163d78d6880201bfc82f3b84c9d181eaeddedf3f680ea59",
+      "size": 24792
+    },
+    {
+      "path": "bundles/areaitem/areaitem0505",
+      "bundleName": "areaitem/areaitem0505",
+      "sha256": "a646588560ce7bb3a727c7027c6c5a0a8cc787d8bd0a3d8cc1e5d47b7d46ae78",
+      "size": 23100
+    },
+    {
+      "path": "bundles/areaitem/areaitem0506",
+      "bundleName": "areaitem/areaitem0506",
+      "sha256": "5608076bf4b29428ee470006e00d3b65051b9c02dff44f26910521049fba2f62",
+      "size": 24252
+    },
+    {
+      "path": "bundles/areaitem/areaitem0507",
+      "bundleName": "areaitem/areaitem0507",
+      "sha256": "5820186dbc59d1299160f233594e28af5bfc1b5c0ef48c39231c59fac6e8542c",
+      "size": 14522
+    },
+    {
+      "path": "bundles/areaitem/areaitem0508",
+      "bundleName": "areaitem/areaitem0508",
+      "sha256": "9a70e98a354aef588e895d8996b3f66a32ba51bf150289afb125bf7776aff663",
+      "size": 10971
+    },
+    {
+      "path": "bundles/areaitem/areaitem0509",
+      "bundleName": "areaitem/areaitem0509",
+      "sha256": "5c35edcb0741819f2be001c390e1968baebcbcd647a52ec6aefc5c23e8949a50",
+      "size": 28282
+    },
+    {
+      "path": "bundles/areaitem/areaitem0701",
+      "bundleName": "areaitem/areaitem0701",
+      "sha256": "956c159bc0f5b48b731c983d8f79ffef23292c412eeb1e8a1af8a4b406a36eca",
+      "size": 20968
+    },
+    {
+      "path": "bundles/areaitem/areaitem0702",
+      "bundleName": "areaitem/areaitem0702",
+      "sha256": "30a184c2020138e9a45f3b448c366c0d0966b5331185b2594405000da9deb2a8",
+      "size": 17393
+    },
+    {
+      "path": "bundles/areaitem/areaitem0703",
+      "bundleName": "areaitem/areaitem0703",
+      "sha256": "0775b4ef88f27a69a1025f150d124e84e0ccc87c89600ac3448817ef308ece09",
+      "size": 17513
+    },
+    {
+      "path": "bundles/areaitem/areaitem0704",
+      "bundleName": "areaitem/areaitem0704",
+      "sha256": "879c17aa8b2e3f70ad60c3ffabdedbabcf2f20fc130b5e2f43d3ee383a2548b7",
+      "size": 12539
+    },
+    {
+      "path": "bundles/areaitem/areaitem0705",
+      "bundleName": "areaitem/areaitem0705",
+      "sha256": "ed6cfc943ee467c86ea07bb33ce8a01a5a3b9eb35d86220a4c090cc236e26339",
+      "size": 24369
+    },
+    {
+      "path": "bundles/areaitem/areaitem0706",
+      "bundleName": "areaitem/areaitem0706",
+      "sha256": "473ea2d7d79780007253295be69373326df214bf829816eb8dde558c7097c054",
+      "size": 26807
+    },
+    {
+      "path": "bundles/areaitem/areaitem0707",
+      "bundleName": "areaitem/areaitem0707",
+      "sha256": "f6d18c10a54d725025e1594c284a80c87001fa6f5bd9e040bcc7e3c87f7f0b8b",
+      "size": 454494
+    },
+    {
+      "path": "bundles/areaitem/areaitem0708",
+      "bundleName": "areaitem/areaitem0708",
+      "sha256": "0aa87b1ac6cfbdd52be0687908cbfbdb6635946f9c1038855cb84f78d4d72556",
+      "size": 15823
+    },
+    {
+      "path": "bundles/areaitem/areaitem0709",
+      "bundleName": "areaitem/areaitem0709",
+      "sha256": "55ad669630f3e59d5b9e43bf0aa9a7708aea879def448b047888bf412e7001d4",
+      "size": 35109
+    },
+    {
+      "path": "bundles/areaitem/areaitem0801",
+      "bundleName": "areaitem/areaitem0801",
+      "sha256": "114e512576900c00ba7f5144428ac32407d6a6051100005ff64b6817b03b0fec",
+      "size": 28281
+    },
+    {
+      "path": "bundles/areaitem/areaitem0802",
+      "bundleName": "areaitem/areaitem0802",
+      "sha256": "13af235fc91e18b8b5c394dde612bbb17a3ef85535342bf0bc7ad4d17a69d7d8",
+      "size": 19310
+    },
+    {
+      "path": "bundles/areaitem/areaitem0803",
+      "bundleName": "areaitem/areaitem0803",
+      "sha256": "0637ca1450d5c32a7e2dd80f9e23d0f6787c1d0aa2048c60ee6e0cc41c422c0d",
+      "size": 14070
+    },
+    {
+      "path": "bundles/areaitem/areaitem0804",
+      "bundleName": "areaitem/areaitem0804",
+      "sha256": "425b02d2c4a92908b930f7a74b139dd2e0eba96073868aac5ae3fe2689ceb099",
+      "size": 10776
+    },
+    {
+      "path": "bundles/areaitem/areaitem0805",
+      "bundleName": "areaitem/areaitem0805",
+      "sha256": "1c98da06caa472a329544b73b2d83204809f036cd4483ebc0b636a69a2a705b6",
+      "size": 10089
+    },
+    {
+      "path": "bundles/areaitem/areaitem0806",
+      "bundleName": "areaitem/areaitem0806",
+      "sha256": "e9ac98e4363e8be92031a9d950dc31cac11ec02aa6f34895a6d574f903d587bb",
+      "size": 11618
+    },
+    {
+      "path": "bundles/areaitem/areaitem0807",
+      "bundleName": "areaitem/areaitem0807",
+      "sha256": "b087548f18190b93dc468d27adbab6ee7be6b80df76b116da0235ba1acf89e2f",
+      "size": 10649
+    },
+    {
+      "path": "bundles/areaitem/areaitem0808",
+      "bundleName": "areaitem/areaitem0808",
+      "sha256": "7c4c36f1874891ba75f5d380aa32cb5b6e54cd24edb8f219b9e9984f09bdfe70",
+      "size": 25308
+    },
+    {
+      "path": "bundles/areaitem/areaitem0809",
+      "bundleName": "areaitem/areaitem0809",
+      "sha256": "79265fb50a4fc13bf96d37910b46f0e3fe3f34f71fe116794873efd1f82e055e",
+      "size": 50133
+    },
+    {
+      "path": "bundles/areaitem/areaitem0810",
+      "bundleName": "areaitem/areaitem0810",
+      "sha256": "891a9b1ce158004c0e623c8ce16b62e5af4651b1db797aded6f5d13480df2811",
+      "size": 14739
+    },
+    {
+      "path": "bundles/areaitem/areaitem0901",
+      "bundleName": "areaitem/areaitem0901",
+      "sha256": "549f1828d3b1447b55fae36ec0397307920c62b0bae6f9ca911591511e5ae07e",
+      "size": 26741
+    },
+    {
+      "path": "bundles/areaitem/areaitem0902",
+      "bundleName": "areaitem/areaitem0902",
+      "sha256": "c4e06ffd0b4d08a7034912dd36ad819b6a74b53c16c4d13943fab3f8586aa011",
+      "size": 22236
+    },
+    {
+      "path": "bundles/areaitem/areaitem0903",
+      "bundleName": "areaitem/areaitem0903",
+      "sha256": "740ad6305b7356453bb731765e1bbad1cfc6532ee27c0b7fe61e6d30c809025f",
+      "size": 21727
+    },
+    {
+      "path": "bundles/areaitem/areaitem0904",
+      "bundleName": "areaitem/areaitem0904",
+      "sha256": "549554d4c7d337877091336e06a8028d2193c1e5293528e82dab887888cf9386",
+      "size": 20564
+    },
+    {
+      "path": "bundles/areaitem/areaitem0905",
+      "bundleName": "areaitem/areaitem0905",
+      "sha256": "4acc20341cd450a2adb259134cbbe548839c80a1b69c94d4fde0b45e7272914e",
+      "size": 27621
+    },
+    {
+      "path": "bundles/areaitem/areaitem0906",
+      "bundleName": "areaitem/areaitem0906",
+      "sha256": "6553a0b4ac9877f4a2b54b62f0f5ddf29c015a54dddc044fb1a988d8eba609b9",
+      "size": 11229
+    },
+    {
+      "path": "bundles/areaitem/areaitem0907",
+      "bundleName": "areaitem/areaitem0907",
+      "sha256": "bc11f32d408d765539a2b84b32bc87e1fba77f5f51e5d9dbe64a9c596eaa03b6",
+      "size": 107625
+    },
+    {
+      "path": "bundles/areaitem/areaitem0908",
+      "bundleName": "areaitem/areaitem0908",
+      "sha256": "66a1f9ee6d5f59e28dc760b7c0e1f1496afc8b8e316fa0e650d18cfc7f70cad3",
+      "size": 45137
+    },
+    {
+      "path": "bundles/areaitem/areaitem0909",
+      "bundleName": "areaitem/areaitem0909",
+      "sha256": "ccd698f06e0955e19bcb894be2a57348654bc2af67a8d6d162789f6a5bc2cf56",
+      "size": 20266
+    },
+    {
+      "path": "bundles/areaitem/areaitem1",
+      "bundleName": "areaitem/areaitem1",
+      "sha256": "023a239d0bd2ec7e499d595303b50bbe2d7615a780ce34938d03708144c2054c",
+      "size": 16099
+    },
+    {
+      "path": "bundles/areaitem/areaitem100",
+      "bundleName": "areaitem/areaitem100",
+      "sha256": "2b5114b1092439d36445773bfcae38a587a042c39d1b0dbef42d62de04ce5d0c",
+      "size": 14371
+    },
+    {
+      "path": "bundles/areaitem/areaitem1001",
+      "bundleName": "areaitem/areaitem1001",
+      "sha256": "9713af77965cde89deb988f0fc1c7081091af052a19ab9f562638c989889a1c6",
+      "size": 11733
+    },
+    {
+      "path": "bundles/areaitem/areaitem1002",
+      "bundleName": "areaitem/areaitem1002",
+      "sha256": "8200d46f8ad75fb88132a37c7b17fdfd2ce60ee43fe5f960931611e91736ee1f",
+      "size": 17389
+    },
+    {
+      "path": "bundles/areaitem/areaitem1003",
+      "bundleName": "areaitem/areaitem1003",
+      "sha256": "fc2af3d68b71c2e46c74735a9689c16fc3a6c1468e23228cc07e7c97cffc0237",
+      "size": 19107
+    },
+    {
+      "path": "bundles/areaitem/areaitem1004",
+      "bundleName": "areaitem/areaitem1004",
+      "sha256": "46297a4fbaebf2450175c51686572d7974af803e788dc1241f59ed16eff887ff",
+      "size": 18551
+    },
+    {
+      "path": "bundles/areaitem/areaitem1005",
+      "bundleName": "areaitem/areaitem1005",
+      "sha256": "8ef99534e1a679141197d8cc57aba0b5ee1e89f971a0d7354a98a4c7fc1f8e57",
+      "size": 11388
+    },
+    {
+      "path": "bundles/areaitem/areaitem1006",
+      "bundleName": "areaitem/areaitem1006",
+      "sha256": "e629e45e1455a9137a9a042fafb0e66a5e3da611ae89e7f9a73d8c1b5f932b49",
+      "size": 17407
+    },
+    {
+      "path": "bundles/areaitem/areaitem1007",
+      "bundleName": "areaitem/areaitem1007",
+      "sha256": "24ca445ac6355021cf4a0669960477c7399f44d0f7ab8d3898e64633fe2f3a6a",
+      "size": 15379
+    },
+    {
+      "path": "bundles/areaitem/areaitem1008",
+      "bundleName": "areaitem/areaitem1008",
+      "sha256": "1600dbafd0421cd4f9bd775047d0139852eac0cb0238ab89b61eeacffb135ced",
+      "size": 13798
+    },
+    {
+      "path": "bundles/areaitem/areaitem1101",
+      "bundleName": "areaitem/areaitem1101",
+      "sha256": "b3b8a10e94db79b2bbaf5e279525fa554a996a66268caf9a13510b384ccced40",
+      "size": 39407
+    },
+    {
+      "path": "bundles/areaitem/areaitem1102",
+      "bundleName": "areaitem/areaitem1102",
+      "sha256": "718fff9573166f6b393cea3539d0a7c73993cc692f9a57130a86c00df9550d09",
+      "size": 50812
+    },
+    {
+      "path": "bundles/areaitem/areaitem1103",
+      "bundleName": "areaitem/areaitem1103",
+      "sha256": "7d00f875ac626a35c2d08cb75995432d9d7afd25598019e1338fd708c8960c02",
+      "size": 44888
+    },
+    {
+      "path": "bundles/areaitem/areaitem1104",
+      "bundleName": "areaitem/areaitem1104",
+      "sha256": "8c502cc1599f6ceda0f6c99f81a0d8ee9b667ac5ec2072c7c7b7805457ff7191",
+      "size": 47910
+    },
+    {
+      "path": "bundles/areaitem/areaitem1105",
+      "bundleName": "areaitem/areaitem1105",
+      "sha256": "3aefc9f57d216991316e3e4948789301cb8d511f5b02b0d86a8130f2402490fd",
+      "size": 35594
+    },
+    {
+      "path": "bundles/areaitem/areaitem1301",
+      "bundleName": "areaitem/areaitem1301",
+      "sha256": "b774e195c9b11bc738492b18c7b915b4f5471a65d43056bcf4d7c4dad725a16c",
+      "size": 31123
+    },
+    {
+      "path": "bundles/areaitem/areaitem1302",
+      "bundleName": "areaitem/areaitem1302",
+      "sha256": "b1ff30cf1430d12c9d89785028401c20c2ef3804456fdb1b1a5327ac89fda59f",
+      "size": 47865
+    },
+    {
+      "path": "bundles/areaitem/areaitem1303",
+      "bundleName": "areaitem/areaitem1303",
+      "sha256": "2e4209f0fcbd0851d50f276da0e35666ed40453d64b35c0ef461aba29a3b890e",
+      "size": 27939
+    },
+    {
+      "path": "bundles/areaitem/areaitem1304",
+      "bundleName": "areaitem/areaitem1304",
+      "sha256": "b532df2b04ab0cde94147dd1a074dca3a3bc94a65bfb7347764c4a839ce0f468",
+      "size": 18716
+    },
+    {
+      "path": "bundles/areaitem/areaitem1305",
+      "bundleName": "areaitem/areaitem1305",
+      "sha256": "64a624ab3e13213d71cd9def6c9eed2b325a9015938345beed19f4373edc329f",
+      "size": 51453
+    }
+  ],
+  "bundleBytes": 1841051
+}
